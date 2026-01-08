@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Drink Haven - Refreshing Beverages</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+            rel="stylesheet"
+        />
+        <style>
+            body {
+                font-family: "Arial", sans-serif;
+            }
+            .hero {
+                background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+                color: white;
+                padding: 100px 0;
+            }
+            .card {
+                transition: transform 0.3s;
+            }
+            .card:hover {
+                transform: translateY(-5px);
+            }
+            .drink-card {
+                background: #f8f9fa;
+                border-radius: 10px;
+                padding: 20px;
+                margin-bottom: 20px;
+            }
+            .carousel-item img {
+                height: 400px;
+                object-fit: cover;
+            }
+            .search-bar {
+                max-width: 300px;
+            }
+        </style>
+    </head>
+    <body>
+        <nav
+            class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"
+            aria-label="Main navigation"
+        >
+            <div class="container">
+                <a class="navbar-brand" href="#"
+                    ><i class="fas fa-glass-cheers"></i> Drink Haven</a
+                >
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#categories">Categories</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#deals">Hot Deals</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#new-arrivals">New Arrivals</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item">
+                            <form class="d-flex search-bar" role="search" aria-label="Search drinks">
+                                <input
+                                    class="form-control me-2"
+                                    type="search"
+                                    placeholder="Search drinks..."
+                                    aria-label="Search"
+                                />
+                                <button class="btn btn-outline-light" type="submit">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </form>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <section id="home" class="hero text-center" tabindex="0">
+                <div class="container">
+                    <h1>Welcome to Drink Haven</h1>
+                    <p class="lead">
+                        Discover the perfect blend of flavors and refreshment in every
+                        sip.
+                    </p>
+                    <a href="#menu" class="btn btn-light btn-lg">Explore Our Menu</a>
+                </div>
+            </section>
+
+            <!-- Image Slider -->
+            <section class="py-5" aria-label="Featured drinks slider">
+                <div class="container">
+                    <div
+                        id="carouselExample"
+                        class="carousel slide"
+                        data-bs-ride="carousel"
+                    >
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img
+                                    src="https://via.placeholder.com/800x400?text=Refreshing+Drinks"
+                                    class="d-block w-100"
+                                    alt="Refreshing Drinks"
+                                />
+                            </div>
+                            <div class="carousel-item">
+                                <img
+                                    src="https://via.placeholder.com/800x400?text=Exotic+Cocktails"
+                                    class="d-block w-100"
+                                    alt="Exotic Cocktails"
+                                />
+                            </div>
+                            <div class="carousel-item">
+                                <img
+                                    src="https://via.placeholder.com/800x400?text=Coffee+Delights"
+                                    class="d-block w-100"
+                                    alt="Coffee Delights"
+                                />
+                            </div>
+                        </div>
+                        <button
+                            class="carousel-control-prev"
+                            type="button"
+                            data-bs-target="#carouselExample"
+                            data-bs-slide="prev"
+                        >
+                            <span
+                                class="carousel-control-prev-icon"
+                                aria-hidden="true"
+                            ></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button
+                            class="carousel-control-next"
+                            type="button"
+                            data-bs-target="#carouselExample"
+                            data-bs-slide="next"
+                        >
+                            <span
+                                class="carousel-control-next-icon"
+                                aria-hidden="true"
+                            ></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="menu" class="py-5" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">Our Drink Menu</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img
+                                    src="https://via.placeholder.com/300x200?text=Espresso"
+                                    class="card-img-top"
+                                    alt="Espresso"
+                                />
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Espresso Delight</h5>
+                                    <p class="card-text">
+                                        Rich and bold espresso with a hint of caramel.
+                                    </p>
+                                    <span class="badge bg-primary">$4.50</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img
+                                    src="https://via.placeholder.com/300x200?text=Cocktail"
+                                    class="card-img-top"
+                                    alt="Cocktail"
+                                />
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Tropical Breeze</h5>
+                                    <p class="card-text">
+                                        A refreshing mix of pineapple, coconut, and lime.
+                                    </p>
+                                    <span class="badge bg-primary">$6.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img
+                                    src="https://via.placeholder.com/300x200?text=Berry+Drink"
+                                    class="card-img-top"
+                                    alt="Berry Drink"
+                                />
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Berry Bliss</h5>
+                                    <p class="card-text">
+                                        A delightful blend of mixed berries and sparkling
+                                        water.
+                                    </p>
+                                    <span class="badge bg-primary">$5.50</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="categories" class="py-5 bg-light" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">Explore Popular Categories</h2>
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i
+                                        class="fas fa-coffee fa-3x text-warning mb-3"
+                                        aria-hidden="true"
+                                    ></i>
+                                    <h5>Coffee</h5>
+                                    <p>Classic and specialty coffees.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i
+                                        class="fas fa-cocktail fa-3x text-danger mb-3"
+                                        aria-hidden="true"
+                                    ></i>
+                                    <h5>Cocktails</h5>
+                                    <p>Exotic and refreshing cocktails.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i
+                                        class="fas fa-wine-glass fa-3x text-purple mb-3"
+                                        aria-hidden="true"
+                                    ></i>
+                                    <h5>Smoothies</h5>
+                                    <p>Healthy and delicious smoothies.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i
+                                        class="fas fa-glass-water fa-3x text-info mb-3"
+                                        aria-hidden="true"
+                                    ></i>
+                                    <h5>Juices</h5>
+                                    <p>Fresh and natural fruit juices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="deals" class="py-5" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">Hot Deals</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">Buy 2 Get 1 Free</h5>
+                                    <p class="card-text">On all smoothies this week!</p>
+                                    <span class="badge bg-danger">Limited Time</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">20% Off Cocktails</h5>
+                                    <p class="card-text">Happy hour from 5-7 PM.</p>
+                                    <span class="badge bg-success">Daily</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="new-arrivals" class="py-5 bg-light" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">New Arrivals</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img
+                                    src="https://via.placeholder.com/300x200?text=New+Drink+1"
+                                    class="card-img-top"
+                                    alt="New Drink 1"
+                                />
+                                <div class="card-body">
+                                    <h5 class="card-title">Mango Tango</h5>
+                                    <p class="card-text">Fresh mango with a twist of lime.</p>
+                                    <span class="badge bg-primary">$5.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img
+                                    src="https://via.placeholder.com/300x200?text=New+Drink+2"
+                                    class="card-img-top"
+                                    alt="New Drink 2"
+                                />
+                                <div class="card-body">
+                                    <h5 class="card-title">Green Detox</h5>
+                                    <p class="card-text">A healthy blend of greens and fruits.</p>
+                                    <span class="badge bg-primary">$6.50</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <img
+                                    src="https://via.placeholder.com/300x200?text=New+Drink+3"
+                                    class="card-img-top"
+                                    alt="New Drink 3"
+                                />
+                                <div class="card-body">
+                                    <h5 class="card-title">Spiced Latte</h5>
+                                    <p class="card-text">Warm latte with cinnamon and nutmeg.</p>
+                                    <span class="badge bg-primary">$4.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="recommended" class="py-5" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">Recommended for You</h2>
+                    <div class="row g-4">
+                        <div class="col-md-12">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <img
+                                        src="https://via.placeholder.com/600x300?text=Recommended+Drink"
+                                        class="img-fluid mb-3"
+                                        alt="Recommended Drink"
+                                    />
+                                    <h5 class="card-title">Signature Drink of the Month</h5>
+                                    <p class="card-text">
+                                        Try our special blend, crafted with the finest
+                                        ingredients.
+                                    </p>
+                                    <a href="#menu" class="btn btn-primary">Order Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="how-it-works" class="py-5 bg-light" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">How It Works</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4 text-center">
+                            <i
+                                class="fas fa-search fa-3x text-primary mb-3"
+                                aria-hidden="true"
+                            ></i>
+                            <h5>1. Browse Menu</h5>
+                            <p>Explore our wide range of drinks and find your favorite.</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <i
+                                class="fas fa-shopping-cart fa-3x text-success mb-3"
+                                aria-hidden="true"
+                            ></i>
+                            <h5>2. Place Order</h5>
+                            <p>Add items to your cart and customize as needed.</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <i
+                                class="fas fa-truck fa-3x text-warning mb-3"
+                                aria-hidden="true"
+                            ></i>
+                            <h5>3. Enjoy Delivery</h5>
+                            <p>Get your drinks delivered fresh and fast.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="py-5" tabindex="0">
+                <div class="container">
+                    <h2 class="text-center mb-4">About Drink Haven</h2>
+                    <p class="text-center">
+                        At Drink Haven, we are passionate about crafting unique and
+                        delicious beverages that bring joy to every moment. From classic
+                        coffees to exotic cocktails, our menu is designed to refresh and
+                        inspire.
+                    </p>
+                </div>
+            </section>
+
+            <section id="contact" class="py-5 bg-light" tabindex="0">
+                <div class="container text-center">
+                    <h2>Contact Us</h2>
+                    <p>Get in touch for reservations or custom orders!</p>
+                    <a href="mailto:info@drinkhaven.com" class="btn btn-primary"
+                        >Email Us</a
+                    >
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-dark text-white text-center py-3" tabindex="0">
+            <p>&copy; 2025 Drink Haven. All rights reserved.</p>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
